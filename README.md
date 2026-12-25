@@ -100,27 +100,32 @@ wayfair-ecommerce-sales-analytics/
 ### 1. Overview
 KPI cards, monthly revenue for both years (showing the November peak) and the order status mix.
 
-![Overview](screenshots/overview.png)
+<img width="1311" height="742" alt="image" src="https://github.com/user-attachments/assets/0384ec7b-35c9-4cde-bccb-201ecaf3e1aa" />
+
 
 ### 2. Products
 Revenue by category, return rate by category and the top products by profit.
 
-![Products](screenshots/products.png)
+<img width="1322" height="740" alt="image" src="https://github.com/user-attachments/assets/50cab000-7e69-4b7b-b29e-ae541a7474dd" />
+
 
 ### 3. Customers
 Channel quality, RFM segments, a cohort retention heatmap and top customers.
 
-![Customers](screenshots/customers.png)
+<img width="1327" height="742" alt="image" src="https://github.com/user-attachments/assets/0ef95e7c-aad6-4267-9205-cab370f16fdf" />
+
 
 ### 4. Promotions & Discount Impact
 A waterfall from gross revenue to gross profit, discount rate by month, and margin by discount code.
 
-![Promotions](screenshots/promotions.png)
+<img width="1325" height="741" alt="image" src="https://github.com/user-attachments/assets/1ce52efa-efd9-4b15-8906-668be80fa884" />
+
 
 ### 5. Product Detail (drill-through)
 A hidden page that opens when you right-click a product on the Products page.
 
-![Product Detail](screenshots/product_detail.png)
+<img width="1326" height="740" alt="image" src="https://github.com/user-attachments/assets/6bd67120-1cb7-4835-b526-1f98808cc830" />
+
 
 ## 💡 Key Insights
 
