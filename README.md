@@ -100,7 +100,8 @@ wayfair-ecommerce-sales-analytics/
 ### 1. Overview
 KPI cards, monthly revenue for both years (showing the November peak) and the order status mix.
 
-<img width="1311" height="742" alt="image" src="https://github.com/user-attachments/assets/0384ec7b-35c9-4cde-bccb-201ecaf3e1aa" />
+<img width="1326" height="737" alt="image" src="https://github.com/user-attachments/assets/f20d16dd-ba22-48c5-bcea-f409aabcb428" />
+
 
 
 ### 2. Products
