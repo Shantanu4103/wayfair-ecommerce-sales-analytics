@@ -2,7 +2,6 @@
 
 **MySQL · SQL · Power BI · DAX**
 
-![Dashboard preview](screenshots/overview.png)
 
 ---
 
